@@ -1,5 +1,7 @@
-Welcome to the lab-tycoon-desktop wiki!
+# Welcome to the lab-tycoon-desktop wiki!
 
-### How to build
+## How to build
 
-pyinstaller app\main.py -p ./app/ --add-data=./app/server/data;./server/data --clean 
+### Windows
+
+pyinstaller app\main.py -p ./app/ --add-data=./app/server/data;./server/data --clean --onefile --noconsole
