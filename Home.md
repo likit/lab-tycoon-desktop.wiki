@@ -4,4 +4,4 @@
 
 ### Windows
 
-pyinstaller app\main.py -p ./app/ --add-data=./app/server/data;./server/data --clean --onefile --noconsole
+pyinstaller --onefile --add-data "app/logo.png;app" --clean --noconsole run.py
